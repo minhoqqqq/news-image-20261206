@@ -1,26 +1,23 @@
-"""Copy the Dec 6 news image to the make.fun output directory.
+"""Build the output image for the Dec 6 news-image entry.
 
-The entry image is the newspaper-style infographic for Sunday
-6 December 2026: a large date header, an event strip, six main
-stories each with a photo, and an "Also on Sunday 6 December" list.
-This program only copies the image the repository holds; it needs
-no network and writes the same bytes on every run.
+The repository holds one finished picture, entry.png. Running this
+script places a byte-for-byte copy of it where the bounty expects
+an image, and nothing else happens: no downloads, no edits.
 """
 
 import os
 import shutil
+from pathlib import Path
 
-SOURCE_NAME = "entry.png"
+HERE = Path(__file__).resolve().parent
+PICTURE = HERE / "entry.png"
 
 
-def run():
-    base = os.path.dirname(os.path.abspath(__file__))
-    source = os.path.join(base, SOURCE_NAME)
-    target_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(target_dir, exist_ok=True)
-    target = os.path.join(target_dir, SOURCE_NAME)
-    shutil.copyfile(source, target)
+def main():
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    shutil.copy(PICTURE, folder / "entry.png")
 
 
 if __name__ == "__main__":
-    run()
+    main()
