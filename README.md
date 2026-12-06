@@ -13,7 +13,8 @@ One image summing up the world news of Sunday 6 December 2026, for the
 with a photo on top of each story card, approved by the user after the
 "after's polls close" typo in the Gambia card was fixed to "after polls
 close". Large date header, event strip, six main stories and
-an "Also on Sunday 6 December" list:
+an "Also on Sunday 6 December" list, with six more short items below
+the main stories:
 
 1. Ukraine — Russian strikes kill at least 12; Kaniv dam targeted
 2. United States — Firing squad executes Fort Hood gunman
