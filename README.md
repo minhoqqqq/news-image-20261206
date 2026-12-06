@@ -1,33 +1,33 @@
-# Sum up 6 December's world news in one image
+# 6 December 2026, in one image
 
 [![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
 [![Rank](https://make.fun/badge/news-image-20261206/minhoqqqq/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
 [![Reward](https://make.fun/badge/news-image-20261206/minhoqqqq/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-One image summing up the world news of Sunday 6 December 2026, for the
-[make.fun bounty "Sum up 6 December's world news in one image"](https://make.fun/bounty/news-image-20261206).
+This is an entry for the make.fun bounty
+[Sum up 6 December's world news in one image](https://make.fun/bounty/news-image-20261206):
+a single picture that sums up Sunday 6 December 2026.
 
-## The image
+## What the picture shows
 
-`entry.png` (1024x1024, PNG, 383,934 bytes) is the newspaper-style version
-with a photo on top of each story card, approved by the user after the
-"after's polls close" typo in the Gambia card was fixed to "after polls
-close". Large date header, event strip, six main stories and
-an "Also on Sunday 6 December" list, with six more short items below
-the main stories:
+`entry.png` is 1024 by 1024 pixels and 383,934 bytes. It is laid out
+like a newspaper front page: a big date at the top, a strip of the
+day's events, six main stories with a photo above each one, and a
+list of six more stories underneath, so the whole day is visible
+at a glance. The six main stories are:
 
-1. Ukraine — Russian strikes kill at least 12; Kaniv dam targeted
-2. United States — Firing squad executes Fort Hood gunman
-3. Pakistan — Reko Diq mine siege ends: 8 hostages dead
-4. Saudi Arabia / Yemen — Saudis say Houthi missile downed over Riyadh
-5. Gaza — Israel kills Hamas military chief in Gaza
-6. The Gambia — Gambia votes as Barrow seeks third term
+- Russian strikes kill at least 12 in Ukraine; the Kaniv dam is targeted
+- A firing squad executes the Fort Hood gunman in the United States
+- The Reko Diq mine siege ends in Pakistan, with 8 hostages dead
+- Saudis say a Houthi missile was downed over Riyadh
+- Israel kills the Hamas military chief in Gaza
+- The Gambia votes as Barrow seeks a third term
 
-## How it runs
+## Running it
 
-`main.py` (Python 3.13, standard library only) copies `entry.png` to
-`/output/entry.png`. It runs with no network and writes the same bytes
-every time.
+`main.py` needs Python 3.13 and nothing beyond the standard library.
+It copies `entry.png` to `/output/entry.png`, with no network, and
+the copy is identical every time.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=out python3 main.py
