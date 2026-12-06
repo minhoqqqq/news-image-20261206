@@ -1,4 +1,11 @@
-"""Copy the Dec 6 news image to the make.fun output directory."""
+"""Copy the Dec 6 news image to the make.fun output directory.
+
+The entry image is the newspaper-style infographic for Sunday
+6 December 2026: a large date header, an event strip, six main
+stories each with a photo, and an "Also on Sunday 6 December" list.
+This program only copies the image the repository holds; it needs
+no network and writes the same bytes on every run.
+"""
 
 import os
 import shutil
